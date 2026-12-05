@@ -42,7 +42,7 @@ Troll Trip can be installed from the browser, so it gets its own icon and opens 
 - **Chrome on Android:** ⋮ menu → **Add to home screen** → **Install**.
 - **Safari on iPhone / iPad:** Share → **Add to Home Screen**.
 
-After the first visit, solo and same-screen play also work offline. Online play needs the internet.
+After the first visit, playing with keyboard and game controllers also works offline. Phones as controllers and online play need the internet.
 
 ## The 10 levels
 

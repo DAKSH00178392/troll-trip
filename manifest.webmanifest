@@ -1,0 +1,24 @@
+{
+  "name": "Troll Trip",
+  "short_name": "Troll Trip",
+  "description": "A party platformer for 1-4 players where the levels lie to you and your friends do too.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#1b1035",
+  "theme_color": "#1b1035",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "media/trolled.jpg", "sizes": "800x450", "type": "image/jpeg", "form_factor": "wide", "label": "The troll button flips everyone's controls" },
+    { "src": "media/lava.jpg", "sizes": "800x450", "type": "image/jpeg", "form_factor": "wide", "label": "Climb away from the rising lava" }
+  ]
+}

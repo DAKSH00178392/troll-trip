@@ -6,6 +6,14 @@
 <meta name="theme-color" content="#1b1035">
 <meta name="description" content="Troll Trip: a 2-4 player party platformer full of trick levels. One shared screen, phones as controllers, or online.">
 <title>Troll Trip</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Troll Trip">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1035; color: #f4f1ff; font: 15px/1.4 "Segoe UI", system-ui, sans-serif; touch-action: none; user-select: none; -webkit-user-select: none; }
@@ -1485,6 +1493,8 @@ body.padmode #pad { display: block; position: fixed; inset: 0; background: radia
     showMenu(); requestAnimationFrame(frame);
   }
   if (/[?&]debug\b/.test(location.search)) window.__tt = { players, humans: () => humans, get state() { return state; }, set state(v) { state = v; }, stepLevel, loadLevel, startMatch, get LV() { return LV; }, tiles: () => tiles, get door() { return door; }, get match() { return match; }, kill, LEVELS };
+  // installable app: the service worker saves the game so it opens fast and works offline (solo and same-screen play)
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 })();
 </script>
 </body>

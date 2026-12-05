@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="140" alt="Troll Trip logo"></p>
+
 <h1 align="center">Troll Trip 😈</h1>
 
 <p align="center">
@@ -31,6 +33,16 @@ You can also troll each other. Grab a friend and throw them, stomp on their head
 | **Play on this screen** | 1–4 on one PC | Keyboard, game controllers, and up to 4 phones as controllers. The PC shows a QR code: scan it and your phone becomes a gamepad. |
 | **Play online** | 2–4 | Everyone on their own phone or PC. Quick match, a list of public rooms, or a private room with a 4-letter code. |
 | **On your phone** | 1 | Hold the phone sideways. A stick and buttons appear on the screen. |
+
+## Install it like an app
+
+Troll Trip can be installed from the browser, so it gets its own icon and opens full screen.
+
+- **Chrome on PC:** open the game, then click the install icon at the right of the address bar (or ⋮ menu → **Cast, save and share** → **Install page as app**).
+- **Chrome on Android:** ⋮ menu → **Add to home screen** → **Install**.
+- **Safari on iPhone / iPad:** Share → **Add to Home Screen**.
+
+After the first visit, solo and same-screen play also work offline. Online play needs the internet.
 
 ## The 10 levels
 

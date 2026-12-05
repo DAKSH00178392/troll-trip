@@ -1804,24 +1804,34 @@ body.padmode #pad { display: block; position: fixed; inset: 0; background: radia
     let vh, tx, ty;
     if (LV.mode === 'race') { vh = Math.min(H, 14); tx = scrollX; ty = H - vh; cam.vh = vh; cam.x = tx; cam.y = ty; return; }
     const minH = IS_PHONE ? 9 : 11, maxH = Math.min(H + 1, IS_PHONE ? 15 : 18);
-    vh = clamp(Math.max(y1 - y0 + 6, (x1 - x0 + 8) / a), minH, maxH);
+    const need = Math.max(y1 - y0 + 6, (x1 - x0 + 8) / a);
+    vh = clamp(need, minH, maxH);
     if (LV.mode === 'grab') vh = Math.max(H + .5, W / a + .3);
     const vw = vh * a;
     tx = (x0 + x1) / 2 - vw / 2; ty = (y0 + y1) / 2 - vh / 2 - 1;
+    // too far apart to fit: follow whoever is in front, so they can always see themselves and what is coming
+    const prog = p => LV.mode === 'survive' ? -p.y : p.x;
+    const lead = focus.length ? focus.reduce((b, p) => prog(p) > prog(b) ? p : b) : null;
+    cam.lead = lead ? lead.i : -1;
+    if (lead && LV.mode !== 'grab' && need > maxH + .01) {
+      if (LV.mode === 'survive') { ty = lead.y - vh * .38; tx = lead.x + PW / 2 - vw / 2; }
+      else { tx = lead.x + PW / 2 - vw * .55; ty = lead.y - vh / 2; }
+    }
     if (lava !== null) ty = Math.min(ty, lava - vh + 2.5);
     tx = vw >= W ? (W - vw) / 2 : clamp(tx, 0, W - vw);
     ty = vh >= H ? (H - vh) : clamp(ty, 0, H - vh);
     const k = snap ? 1 : Math.min(1, dt * 4);
     cam.vh += (vh - cam.vh) * k; cam.x += (tx - cam.x) * k; cam.y += (ty - cam.y) * k;
-    // anyone left off the screen gets pulled back to the group
-    if (state === 'play' && net.role !== 'guest' && LV.mode !== 'race') {
+    // whoever falls behind, off the screen, is carried up to the leader after a short warning (never the other way round)
+    if (state === 'play' && net.role !== 'guest' && LV.mode !== 'race' && LV.mode !== 'grab' && lead) {
       const vw2 = cam.vh * a;
       for (const p of people) {
-        const off = p.x + PW < cam.x - .5 || p.x > cam.x + vw2 + .5 || p.y > cam.y + cam.vh + 1 || p.y + PH < cam.y - 1;
-        p.offT = off ? p.offT + dt : 0;
-        if (p.offT > 1.4) {
-          const host = people.filter(q => q !== p && q.carriedBy < 0).sort((a2, b2) => hyp(a2.x - (cam.x + vw2 / 2), a2.y - (cam.y + cam.vh / 2)) - hyp(b2.x - (cam.x + vw2 / 2), b2.y - (cam.y + cam.vh / 2)))[0];
-          if (host) { p.x = host.x; p.y = host.y - (host.g === 1 ? 1.2 : -1.2); p.vx = p.vy = 0; p.g = host.g; p.offT = 0; p.inv = .6; Fx('flip', p.x, p.y); }
+        const off = p.x + PW < cam.x - .3 || p.x > cam.x + vw2 + .3 || p.y > cam.y + cam.vh + 1 || p.y + PH < cam.y - 1;
+        const behind = p !== lead && prog(p) < prog(lead) - 1;
+        p.offT = off && behind && p.carriedBy < 0 ? p.offT + dt : 0;
+        if (p.offT > 2.2 && lead.carriedBy < 0 && (lead.onGround || lead.coyote > 0)) {
+          p.x = lead.x - .2 * (lead.face || 1); p.y = lead.y - (lead.g === 1 ? 1.2 : -1.2); p.vx = p.vy = 0; p.g = lead.g; p.offT = 0; p.inv = 1; p.stun = 0;
+          Fx('flip', p.x, p.y); Msg(`${p.name} caught up with ${lead.name} 🫧`, p.col);
         }
       }
     }
@@ -1870,6 +1880,7 @@ body.padmode #pad { display: block; position: fixed; inset: 0; background: radia
         const mx = clamp(cx, cam.x + .45, cam.x + vw - .45), my = clamp(cy, cam.y + .45, cam.y + cam.vh - .45), ang = Math.atan2(cy - my, cx - mx);
         c.save(); c.translate(mx, my); c.fillStyle = p.col; c.globalAlpha = .85;
         c.beginPath(); c.arc(0, 0, .3, 0, Math.PI * 2); c.fill();
+        if (p.offT > 0) { c.strokeStyle = '#fff'; c.lineWidth = .07; c.beginPath(); c.arc(0, 0, .42, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, p.offT / 2.2)); c.stroke(); }
         c.rotate(ang); c.beginPath(); c.moveTo(.42, 0); c.lineTo(.22, -.16); c.lineTo(.22, .16); c.fill(); c.restore();
       }
     }

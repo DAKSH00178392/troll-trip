@@ -11,28 +11,100 @@
   <a href="https://daksh00178392.github.io/troll-trip/"><b>▶ Play now</b></a>
 </p>
 
-<p align="center"><i>Version 0.1 beta</i></p>
+<p align="center"><i>Version 2.0 beta · World 1: Grassland</i></p>
 
 ---
 
 <p>
-  <img src="media/trolled.jpg" width="49%" alt="A player presses the troll button and flips everyone's controls">
-  <img src="media/lava.jpg" width="49%" alt="Four players climb away from rising lava">
+  <img src="media/trolled.jpg" width="49%" alt="A bot plays a troll card while the others climb Bouncy Hills">
+  <img src="media/clouds.jpg" width="49%" alt="A player and three bots run through Cloud Nine, where some clouds are solid and some are not">
 </p>
 
 ## What is Troll Trip?
 
-Everyone plays on one shared screen. The camera keeps all players in view, so there is no split screen. Each level is a short race, a coin grab, an escape or a team puzzle, and every level has tricks: floors that fall away, spikes that appear from nowhere, exits that run off, and signs that lie.
+Everyone plays on one shared screen, with no split screen. Each level is a long run, a race against the screen, a coin grab, a climb away from rising water, or a team trip, and every level is full of traps that look like ordinary things: grass, clouds, bushes, bounce pads, flags, even the sun.
 
-You can also troll each other. Grab a friend and throw them, stomp on their head, shove them into a trap, or press the **troll button** once per level to set off nearby traps or flip everyone else's controls. Each troll that knocks someone out earns you points.
+You can also troll each other. Grab a friend and throw them, stomp on their head, shove them into a trap, or play your **troll card** once per level.
+
+## New in 2.0
+
+### Traps you can't learn by heart
+
+- **Traps change after they fire.** The floor that dropped your friend may be solid when you get there, and the "safe" piece next to it may not be.
+- **Traps read how you play.** Players who jump a lot get traps where they land. Careful players get timers. Players who rush get traps that fire early.
+- **Watching your friends doesn't help.** Some traps wait for the second player, the last player, or whoever copies the one in front.
+- **Signs don't always tell the truth.** When one lies to you, it changes to "TOLD YOU 😈".
+- **Ordinary things attack:** floors drop, split, rise or slide away; clouds hold you, vanish or rain spikes; bushes bite; the sun throws itself at you; "?" blocks give a coin, a shrinking pill or spikes; bounce pads are launch, weak or mega; checkpoint flags can explode; exits can be fake.
+
+### Bots
+
+Play alone or fill empty places with up to 3 bots: **Easy**, **Normal** or **Hard**. Each one has a personality (the rusher, the careful one, the troll). Bots can't see hidden traps either: they learn from deaths, like you, and they troll back.
+
+### Party or Hardcore
+
+- **Party:** sneaky but forgiving. Quick respawns, and races put you back at the edge of the screen.
+- **Hardcore 💀:** traps are nastier, half the checkpoints are gone, and a death in a race knocks you out.
+
+### Funny deaths
+
+Respawn in about half a second, a 💀 death counter for everyone, "HAHA" from the trap that got you, a mocking hint every 10 deaths, plus screen shake and confetti.
 
 ## Ways to play
 
 | Mode | Players | How it works |
 |---|---|---|
-| **Play on this screen** | 1–4 on one PC | Keyboard, game controllers, and up to 4 phones as controllers. The PC shows a QR code: scan it and your phone becomes a gamepad. |
-| **Play online** | 2–4 | Everyone on their own phone or PC. Quick match, a list of public rooms, or a private room with a 4-letter code. |
-| **On your phone** | 1 | Hold the phone sideways. A stick and buttons appear on the screen. |
+| **Play on this screen** | 1–4 on one PC | Keyboard, game controllers, and up to 4 phones as controllers. The PC shows a QR code: scan it and your phone becomes a gamepad. Add bots for empty places. |
+| **Play online** | 2–4 | Everyone on their own phone or PC. Quick match, a list of public rooms, or a private room with a 4-letter code. The host can add bots. |
+| **On your phone** | 1 | Hold the phone sideways. A stick and buttons appear on the screen. Add bots to play against. |
+
+## World 1: Grassland
+
+| # | Level | Type |
+|---|---|---|
+| 1 | Green Hello | Reach the exit first |
+| 2 | Cloud Nine | Reach the exit first: clouds are solid, unless they are not |
+| 3 | Coin Meadow | Grab the most coins (some are bombs) |
+| 4 | Stampede | Keep up with the screen |
+| 5 | Bouncy Hills | Reach the exit: every bounce pad has a mood |
+| 6 | Rising Pond | Climb and survive the rising water |
+| 7 | Picnic Pals | Team: the exit only opens when everyone is inside |
+| 8 | Sunny Side | Reach the exit: the sun has opinions |
+| 9 | Bomb Garden | Grab the most coins (many bombs) |
+| 10 | Grassland Finale | Keep up with the screen, faster |
+
+Levels are long now: about 2–4 minutes each. A **party** game is level 1 plus 4 random levels. You can also play all 10 or practise one level. More worlds are coming.
+
+## Troll cards
+
+Each level you get one random troll card. The player who was trolled most in the last level gets it twice.
+
+| Card | What it does to everyone else |
+|---|---|
+| 🔄 Flip | Their left and right swap for a few seconds |
+| 🔀 Swap | You swap places with the leader |
+| 💣 Trap | Sets off the traps next to them |
+| 🕳️ Hole | Opens the floor under their feet |
+| 🤏 Tiny | Makes them tiny and slow |
+
+## Controls
+
+| Action | Keyboard | Controller | Phone |
+|---|---|---|---|
+| Move | A / D or ← / → | Left stick or d-pad | Stick |
+| Jump (hold to jump higher) | W, ↑ or Space | A | JUMP |
+| Grab / throw | J or E | B or X | GRAB |
+| Troll card (once per level) | K or Q | Y | TROLL |
+| Emotes | 1 – 4 | D-pad up | Emoji buttons |
+| Pause | Esc or P | Start | II |
+
+You can pick a hat in **Settings**.
+
+## Points
+
+- Racing levels: 5 / 3 / 2 / 1 points for 1st to 4th (with 4 players). In "reach the exit" levels, you only score if you get there.
+- Coin levels: ranked by coins.
+- Team level: 3 points each when everyone gets in, plus 1 for the first one in.
+- Troll points: knock someone out with a throw, a shove, a stomp or a troll card and you get a bonus point.
 
 ## Install it like an app
 
@@ -42,46 +114,11 @@ Troll Trip can be installed from the browser, so it gets its own icon and opens 
 - **Chrome on Android:** ⋮ menu → **Add to home screen** → **Install**.
 - **Safari on iPhone / iPad:** Share → **Add to Home Screen**.
 
-After the first visit, playing with keyboard and game controllers also works offline. Phones as controllers and online play need the internet.
-
-## The 10 levels
-
-| # | Level | Type |
-|---|---|---|
-| 1 | Welcome! | Reach the exit first |
-| 2 | Trust Me | Reach the exit first |
-| 3 | Coin Rush | Grab the most coins (some are bombs) |
-| 4 | Run For It | Keep up with the screen or you are out |
-| 5 | Upside Down | Reach the exit, with gravity flips |
-| 6 | Floor Is Lava | Climb and survive the rising lava |
-| 7 | All Aboard | Team: the exit only opens when everyone is inside |
-| 8 | Mirror Mind | Reach the exit, with swapped controls |
-| 9 | Bomb Market | Grab the most coins (many bombs) |
-| 10 | Final Troll | Keep up with the screen, faster |
-
-A **party** game is level 1 plus 4 random levels. You can also play all 10 or practise one level.
-
-## Controls
-
-| Action | Keyboard | Controller | Phone |
-|---|---|---|---|
-| Move | A / D or ← / → | Left stick or d-pad | Stick |
-| Jump (hold to jump higher) | W, ↑ or Space | A | JUMP |
-| Grab / throw | J or E | B or X | GRAB |
-| Troll button (once per level) | K or Q | Y | TROLL |
-| Emotes | 1 – 4 | D-pad up | Emoji buttons |
-| Pause | Esc or P | Start | II |
-
-## Points
-
-- Racing levels: 5 / 3 / 2 / 1 points for 1st to 4th (with 4 players). In "reach the exit" levels, you only score if you get there.
-- Coin levels: ranked by coins.
-- Team level: 3 points each when everyone gets in, plus 1 for the first one in.
-- Troll points: knock someone out with a throw, a shove, a stomp or the troll button and you get a bonus point.
+After the first visit, playing with keyboard, game controllers and bots also works offline. Phones as controllers and online play need the internet.
 
 ## How online play works
 
-Players connect to each other directly (WebRTC through PeerJS) when their networks allow it. When they can't, the game falls back to a relay over secure WebSockets (MQTT). The host's game runs the level and sends it to everyone else, so all players see the same thing.
+Players connect to each other directly (WebRTC through PeerJS) when their networks allow it. When they can't, the game falls back to a relay over secure WebSockets (MQTT). The host's game runs the level, the traps and the bots, and sends it to everyone else, so all players see the same thing.
 
 ## Built with
 

@@ -11,7 +11,7 @@
   <a href="https://daksh00178392.github.io/troll-trip/"><b>▶ Play now</b></a>
 </p>
 
-<p align="center"><i>Version 2.0 beta · World 1: Grassland</i></p>
+<p align="center"><i>Version 2.1 beta · World 1: Grassland · World 2: Frosty Peaks</i></p>
 
 ---
 
@@ -34,6 +34,8 @@ You can also troll each other. Grab a friend and throw them, stomp on their head
 - **Traps read how you play.** Players who jump a lot get traps where they land. Careful players get timers. Players who rush get traps that fire early.
 - **Watching your friends doesn't help.** Some traps wait for the second player, the last player, or whoever copies the one in front.
 - **Signs don't always tell the truth.** When one lies to you, it changes to "TOLD YOU 😈".
+- **Levers:** behind someone? Pull a lever with the grab button and the traps ahead go off under them.
+- **The game lies later on:** a "LEVEL COMPLETE! 🎉" that isn't, and a timer that pretends you're out of time.
 - **Ordinary things attack:** floors drop, split, rise or slide away; clouds hold you, vanish or rain spikes; bushes bite; the sun throws itself at you; "?" blocks give a coin, a shrinking pill or spikes; bounce pads are launch, weak or mega; checkpoint flags can explode; exits can be fake.
 
 ### Bots
@@ -72,7 +74,24 @@ Respawn in about half a second, a 💀 death counter for everyone, "HAHA" from t
 | 9 | Bomb Garden | Grab the most coins (many bombs) |
 | 10 | Grassland Finale | Keep up with the screen, faster |
 
-Levels are long now: about 2–4 minutes each. A **party** game is level 1 plus 4 random levels. You can also play all 10 or practise one level. More worlds are coming.
+## World 2: Frosty Peaks ❄️
+
+Slippery ice (hard to start, harder to stop), icicles that fall, snowmen that throw snowballs to knock you back into pits, cracking snow, levers, and an avalanche that chases you.
+
+| # | Level | Type |
+|---|---|---|
+| 1 | Snow Hello | Reach the exit first |
+| 2 | Slippery Slope | Reach the exit: brakes not included, then run from the avalanche |
+| 3 | Snowball Fight | Grab the most coins while snowmen take aim |
+| 4 | Avalanche! | Keep up with the screen |
+| 5 | Lever Pass | Reach the exit: whoever is behind can pull levers |
+| 6 | Frozen Tower | Climb and survive the rising meltwater |
+| 7 | Rope Team | Team: the hut opens when everyone is inside |
+| 8 | Liar's Lodge | Reach the exit: even the finish and the timer lie |
+| 9 | Coin Blizzard | Grab the most coins on ice |
+| 10 | Peak Finale | Keep up with the screen, faster |
+
+Levels are long: about 2–4 minutes each. Pick a world (or 🎲 Mix) in the menu. A **party** game is the world's first level plus 4 random ones. You can also play a whole world or practise one level. More worlds are coming.
 
 ## Troll cards
 
@@ -92,7 +111,7 @@ Each level you get one random troll card. The player who was trolled most in the
 |---|---|---|---|
 | Move | A / D or ← / → | Left stick or d-pad | Stick |
 | Jump (hold to jump higher) | W, ↑ or Space | A | JUMP |
-| Grab / throw | J or E | B or X | GRAB |
+| Grab / throw / pull a lever | J or E | B or X | GRAB |
 | Troll card (once per level) | K or Q | Y | TROLL |
 | Emotes | 1 – 4 | D-pad up | Emoji buttons |
 | Pause | Esc or P | Start | II |

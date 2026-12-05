@@ -1796,7 +1796,7 @@ body.padmode #pad { display: block; position: fixed; inset: 0; background: radia
     const a = aspect();
     const live = players.filter(p => !p.dead && !p.ghost && !p.finished);
     // the camera follows the people; bots go where they like (they may run off screen)
-    const isBot = p => humans[p.i] && humans[p.i].kind === 'bot', people = live.filter(p => !isBot(p));
+    const isBot = p => humans[p.i] && humans[p.i].kind === 'bot' && !humans[p.i].person, people = live.filter(p => !isBot(p));
     const focus = people.length ? people : live.length ? live : players;
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
     for (const p of focus) { x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x + PW); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y + PH); }
@@ -1819,8 +1819,9 @@ body.padmode #pad { display: block; position: fixed; inset: 0; background: radia
     }
     if (lava !== null) ty = Math.min(ty, lava - vh + 2.5);
     tx = vw >= W ? (W - vw) / 2 : clamp(tx, 0, W - vw);
-    ty = vh >= H ? (H - vh) : clamp(ty, 0, H - vh);
-    const k = snap ? 1 : Math.min(1, dt * 4);
+    ty = vh >= H ? (H - vh) : clamp(ty, Math.max(-4, Math.min(0, y0 - 1.5)), H - vh);   // let the top edge open up when someone jumps above the map
+    const leadOff = lead && (lead.x + PW < cam.x || lead.x > cam.x + cam.vh * a || lead.y + PH < cam.y || lead.y > cam.y + cam.vh);
+    const k = snap ? 1 : Math.min(1, dt * (leadOff ? 12 : 4));   // pan quickly when the leader is off screen (after a death or a swap)
     cam.vh += (vh - cam.vh) * k; cam.x += (tx - cam.x) * k; cam.y += (ty - cam.y) * k;
     // whoever falls behind, off the screen, is carried up to the leader after a short warning (never the other way round)
     if (state === 'play' && net.role !== 'guest' && LV.mode !== 'race' && LV.mode !== 'grab' && lead) {
@@ -2704,7 +2705,7 @@ body.padmode #pad { display: block; position: fixed; inset: 0; background: radia
     loadLevel(0); match = { order: [0], at: 0, total: [0], leader: -1 }; state = 'menu';
     showMenu(); requestAnimationFrame(frame);
   }
-  if (/[?&]debug\b/.test(location.search)) window.__tt = { players, humans: () => humans, get state() { return state; }, set state(v) { state = v; }, stepLevel, loadLevel, startMatch, get LV() { return LV; }, tiles: () => tiles, get door() { return door; }, get match() { return match; }, kill, LEVELS, ents: () => ents, shots: () => shots, makeBot, opts, V, fire, get distMap() { return distMap; }, get danger() { return danger; }, planBot, simulate, scoreSim };
+  if (/[?&]debug\b/.test(location.search)) window.__tt = { get cam() { return cam; }, aspect, updateCamera, players, humans: () => humans, get state() { return state; }, set state(v) { state = v; }, stepLevel, loadLevel, startMatch, get LV() { return LV; }, tiles: () => tiles, get door() { return door; }, get match() { return match; }, kill, LEVELS, ents: () => ents, shots: () => shots, makeBot, opts, V, fire, get distMap() { return distMap; }, get danger() { return danger; }, planBot, simulate, scoreSim };
   // installable app: the service worker saves the game so it opens fast and works offline (solo and same-screen play)
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 })();

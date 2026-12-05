@@ -11,7 +11,7 @@
   <a href="https://daksh00178392.github.io/troll-trip/"><b>▶ Play now</b></a>
 </p>
 
-<p align="center"><i>Version 2.1 beta · World 1: Grassland · World 2: Frosty Peaks</i></p>
+<p align="center"><i>Version 2.2 beta · Grassland · Frosty Peaks · Crumble Castle</i></p>
 
 ---
 
@@ -90,6 +90,27 @@ Slippery ice (hard to start, harder to stop), icicles that fall, snowmen that th
 | 8 | Liar's Lodge | Reach the exit: even the finish and the timer lie |
 | 9 | Coin Blizzard | Grab the most coins on ice |
 | 10 | Peak Finale | Keep up with the screen, faster |
+
+## World 3: Crumble Castle 🏰
+
+Stone crushers with angry faces, gates that need a key (some keys run away, some are bombs), and wind that gusts. Here some signs tell the truth, and some still lie.
+
+| # | Level | Type |
+|---|---|---|
+| 1 | Castle Gate | Reach the exit: bring the key, mind the crushers |
+| 2 | Windy Walls | Reach the exit: wait for the gust, or fly with it |
+| 3 | Treasury | Grab the most coins: the ceiling has a schedule |
+| 4 | Drawbridge Dash | Keep up with the screen |
+| 5 | Key Keeper | Reach the exit: keys run away and explode |
+| 6 | Lava Keep | Climb and survive the rising lava |
+| 7 | Royal Escort | Team: everyone needs whoever has the key |
+| 8 | Half Truths | Reach the exit: half the signs tell the truth |
+| 9 | Gold Gusts | Grab the most coins in the crosswinds |
+| 10 | Castle Finale | Keep up with the screen, faster |
+
+## Stars
+
+Every level has 3 stars: **finish**, **finish with no deaths**, and **be fast** (in coin levels: 12 coins; in climbing levels: reach the top). Stars are saved on your device and shown in the world picker.
 
 Levels are long: about 2–4 minutes each. Pick a world (or 🎲 Mix) in the menu. A **party** game is the world's first level plus 4 random ones. You can also play a whole world or practise one level. More worlds are coming.
 

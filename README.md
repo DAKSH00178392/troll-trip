@@ -11,7 +11,7 @@
   <a href="https://daksh00178392.github.io/troll-trip/"><b>▶ Play now</b></a>
 </p>
 
-<p align="center"><i>Version 2.2 beta · Grassland · Frosty Peaks · Crumble Castle</i></p>
+<p align="center"><i>Version 2.3 · 50 levels in 5 worlds: Grassland · Frosty Peaks · Crumble Castle · Troll Factory · Troll Inferno</i></p>
 
 ---
 
@@ -107,6 +107,40 @@ Stone crushers with angry faces, gates that need a key (some keys run away, some
 | 8 | Half Truths | Reach the exit: half the signs tell the truth |
 | 9 | Gold Gusts | Grab the most coins in the crosswinds |
 | 10 | Castle Finale | Keep up with the screen, faster |
+
+## World 4: Troll Factory 🏭
+
+Conveyor belts (most carry you, some change their mind or go much too fast), saws that run along the floor, saws hidden in the floor, and presses.
+
+| # | Level | Type |
+|---|---|---|
+| 1 | Clock In | Reach the exit first |
+| 2 | Conveyor Chaos | Reach the exit: every belt has a mood |
+| 3 | Gear Grab | Grab the most coins while the machines run |
+| 4 | Assembly Line | Keep up with the screen |
+| 5 | Press Here | Reach the exit: presses, levers and a key |
+| 6 | Smelter | Climb and survive the rising molten metal |
+| 7 | Shift Work | Team: the break room opens when everyone is inside |
+| 8 | Quality Control | Reach the exit: most exits fail inspection |
+| 9 | Bolt Bonanza | Grab the most coins: saws in the floor |
+| 10 | Factory Finale | Keep up with the screen, faster |
+
+## World 5: Troll Inferno 🔥
+
+Lava pits with fireballs, and now the game trolls you too: a fake "not responding" window while the game keeps running, fake lag, lights out, the screen turned upside down or mirrored, and fake end credits.
+
+| # | Level | Type |
+|---|---|---|
+| 1 | Hot Hello | Reach the exit first |
+| 2 | Brimstone Bridge | Reach the exit: cloud bridges over lava |
+| 3 | Devil's Coins | Grab the most coins, sometimes in the dark |
+| 4 | Inferno Run | Keep up with the screen (there is no lag) |
+| 5 | Wrong Way | Reach the exit: left is right, and the screen lies |
+| 6 | Lava Lake | Climb and survive the rising lava, in the dark |
+| 7 | Hell Together | Team: the gate opens when everyone is inside |
+| 8 | Glitch | Reach the exit: the game is definitely not broken |
+| 9 | Coin Furnace | Grab the most coins on a screen that won't stay still |
+| 10 | The Last Troll | The final level: everything from every world, one last time |
 
 ## Stars
 
